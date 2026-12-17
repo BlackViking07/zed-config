@@ -1,0 +1,11 @@
+[
+  {
+    "label": "Run file",
+    "command": "~\\zed-run.bat",
+    "args": ["\"$ZED_FILE\""],
+    "use_new_terminal": false,
+    "allow_concurrent_runs": false,
+    "reveal": "always",
+    "save": "current",
+  },
+]
